@@ -9,7 +9,8 @@ The GenerateMinutesCronExpression static method is used if the user wants to cre
 Scenario : The user wants to create a cron expression that would run a task every 15 minutes.
 
 ```c#
-string cronexpression = CronGenerator.GenerateMinutesCronExpression(15); 
+int minutes = 15
+string cronexpression = CronGenerator.GenerateMinutesCronExpression(minutes); 
 Console.WriteLine(cronexpression);
 //// Console output : "0 0/15 * 1/1 * ? *"
 ```
