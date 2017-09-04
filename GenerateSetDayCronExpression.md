@@ -14,18 +14,18 @@ This method is overloaded, allowing the user to use either the built in System.D
 Scenario : The user wants to create a cron expression that would run at 15:45 every Wednesday.
 
 ```c#
-TimeSpan runTime = new TimeSpan(14, 30, 00);
+TimeSpan runTime = new TimeSpan(15, 45, 00);
 DayOfWeek dayOfWeek = DayOfWeek.Wednesday;
 string cronexpression = CronGenerator.GenerateSetDayCronExpression(runTime, dayOfWeek); 
 Console.WriteLine(cronexpression);
-//// Console output : "0 30 4 ? * WED *"
+//// Console output : "0 45 15 ? * WED *"
 ```
 
 ```c#
-TimeSpan runTime = new TimeSpan(14, 30, 00);
+TimeSpan runTime = new TimeSpan(15, 45, 00);
 int dayOfWeekOver = 3;
 string cronexpression = CronGenerator.GenerateSetDayCronExpression(runTime, dayOfWeek); 
 Console.WriteLine(cronexpression);
-//// Console output : "0 30 4 ? * WED *"
+//// Console output : "0 45 15 ? * WED *"
 
 ```
