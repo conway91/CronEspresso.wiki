@@ -7,7 +7,7 @@ CronEspresso is a .Net package for converting given times and dates into a cron 
 The package contains a list of static methods that except specific values that will create a cron expression depending on the type of cron needed. Below are links to the documentation page for each of the methods that can be utilized.
 
 ### Available methods
-* GenerateMinutesCronExpression TODO
+* [[GenerateMinutesCronExpression]]
 * GenerateHourlyCronExpression TODO
 * GenerateDailyCronExpression TODO
 * GenerateSetDayCronExpression TODO
