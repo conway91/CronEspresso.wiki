@@ -2,8 +2,8 @@ The GenerateMonthlyCronExpression static method is used if the user wants to cre
 
 ### Parameter(s)
 1. runTime (TimeSpan) : The time which the cron will run each day
-2. dayofTheMonthToRunOn (int) : The day of the month the cron will run on (must be between 1 - 31)
-3. monthsToRunOn (int) : The amount of months to wait between triggers (must be between 1 - 12)
+2. dayofTheMonthToRunOn (int) : The day of the month the cron will run on (must be between 1-31)
+3. monthsToRunOn (int) : The amount of months to wait between triggers (must be between 1-12)
 
 ### Usage
 Scenario : The user wants to create a cron expression that would run at 15:45 on the 20th every 2 months.
