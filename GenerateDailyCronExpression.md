@@ -10,4 +10,4 @@ Scenario : The user wants to create a cron expression that would run at 14:30 ev
 TimeSpan runTime = new TimeSpan(14, 30, 00);
 string cronexpression = CronGenerator.GenerateDailyCronExpression(runTime); 
 Console.WriteLine(cronexpression);
-//// Console output : "0 30 4 ? * * *"
+//// Console output : "0 30 14 ? * * *"
