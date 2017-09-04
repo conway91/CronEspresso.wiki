@@ -1,5 +1,3 @@
-# GenerateMinutesCronExpression Documentation 
-
 The GenerateMinutesCronExpression static method is used if the user wants to create a cron expression that runs every x amount of minutes.
 
 ### Parameter(s)
