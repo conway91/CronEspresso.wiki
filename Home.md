@@ -9,7 +9,7 @@ The package contains a list of static methods that except specific values that w
 ### Available methods
 * [[GenerateMinutesCronExpression]]
 * [[GenerateHourlyCronExpression]]
-* GenerateDailyCronExpression TODO
+* [[GenerateDailyCronExpression]]
 * GenerateSetDayCronExpression TODO
 * GenerateWeekDayOnlyCronExpression TODO
 * GenerateMultiDayCronExpression TODO
