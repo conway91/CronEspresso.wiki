@@ -15,5 +15,5 @@ The package contains a list of static methods that except specific values that w
 * [[GenerateMultiDayCronExpression]]
 * [[GenerateMonthlyCronExpression]]
 * [[GenerateSetDayMonthlyCronExpression]]
-* GenerateYearlyCronExpression TODO
+* [[GenerateYearlyCronExpression]]
  
